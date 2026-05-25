@@ -1,0 +1,64 @@
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# SQLite databases
+*.sqlite3
+
+# ChromaDB / vector DB
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# PyInstaller
+*.spec
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy / lint caches
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit cache (if used later)
+.streamlit/
+
+# Secrets / keys
+*.pem
+*.key
+
+# Local config files
+config.local.*
